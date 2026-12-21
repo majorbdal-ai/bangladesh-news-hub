@@ -1,0 +1,47 @@
+name: Cleanup Expired News
+on:
+  schedule:
+    - cron: '0 0 * * *' # Daily at midnight
+  workflow_dispatch:
+
+jobs:
+  cleanup-news:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+      
+      - name: Run Cleanup Script
+        run: |
+          node -e "
+            const fs = require('fs');
+            const NEWS_PATH = 'data/news.json';
+            const data = JSON.parse(fs.readFileSync(NEWS_PATH, 'utf8'));
+            const now = new Date();
+            const sevenDaysAgo = new Date(now.getTime() - 7 * 24 * 60 * 60 * 1000);
+            
+            const filteredItems = data.items.filter(item => {
+                const pubDate = new Date(item.pubDate);
+                return pubDate > sevenDaysAgo;
+            });
+            
+            const expired = data.items.length - filteredItems.length;
+            data.items = filteredItems;
+            data.count = filteredItems.length;
+            data.generatedAt = new Date().toISOString();
+            
+            fs.writeFileSync(NEWS_PATH, JSON.stringify(data, null, 2));
+            console.log('Expired ' + expired + ' items.');
+          "
+      
+      - name: Commit and Push Changes
+        run: |
+          git config user.name "Bangladesh News Hub Bot"
+          git config user.email "bot@news-hub.local"
+          git add data/news.json
+          if ! git diff --cached --quiet; then
+            git commit -m "Daily cleanup: removed expired news [skip ci]"
+            git push origin main
+          fi

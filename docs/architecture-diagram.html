@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="bn" style="margin:0; padding:0; background:#020617; font-family: 'JetBrains Mono', monospace; overflow:hidden">
+<head>
+    <meta charset="UTF-8">
+    <title>বাংলাদেশ নিউজ হাব - আর্কিটেকচার ডায়াগ্রাম</title>
+    <style>
+        body { margin:0; background:#020617; color:#e2e8f0; display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:100vh; }
+        .container { width:90%; max-width:1200px; background:#0f172a; border:1px solid #1e293b; border-radius:12px; padding:20px; box-shadow:0 20px 40px rgba(0,0,0,0.3); }
+        h1 { text-align:center; color:#22d3ee; margin-bottom:30px; font-size:24px; }
+        .diagram { display:flex; flex-wrap:wrap; gap:40px; justify-content:center; align-items:flex-start; }
+        .component { background:rgba(8,51,68,0.4); border:1.5px solid #22d3ee; border-radius:8px; padding:20px; min-width:200px; position:relative; }
+        .backend { background:rgba(6,78,59,0.4); border-color:#34d399; }
+        .database { background:rgba(76,29,149,0.4); border-color:#a78bfa; }
+        .external { background:rgba(30,41,59,0.5); border-color:#94a3b8; }
+        .arrow { position:absolute; font-size:32px; color:#fb923c; }
+        .legend { margin-top:40px; padding:20px; background:#1e293b; border-radius:8px; }
+        .legend-item { display:inline-block; margin:0 15px; padding:8px 12px; border-radius:4px; font-size:12px; }
+        .frontend { background:rgba(8,51,68,0.4); border-color:#22d3ee; }
+        .legend-frontend { background:rgba(8,51,68,0.4); border:1px solid #22d3ee; }
+        .legend-backend { background:rgba(6,78,59,0.4); border:1px solid #34d399; }
+        .legend-database { background:rgba(76,29,149,0.4); border:1px solid #a78bfa; }
+        .legend-external { background:rgba(30,41,59,0.5); border:1px solid #94a3b8; }
+        .connection { color:#fb923c; font-size:24px; margin:0 10px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>বাংলাদেশ নিউজ হাব - আর্কিটেকচার ডায়াগ্রাম</h1>
+        <div class="diagram">
+            <!-- Frontend -->
+            <div class="component frontend" style="order:1; top:0;">
+                <h3 style="color:#22d3ee; margin:0 0 10px 0; font-size:16px;">ফ্রন্টএন্ড (React/Vue)</h3>
+                <ul style="margin:0; padding-left:20px; font-size:11px; color:#94a3b8;">
+                    <li>• UI/UX ইন্টারফেস</li>
+                    <li>• রিয়েল-টাইম সার্চ</li>
+                    <li>• নিউজ কার্ড ডিসপ্লে</li>
+                    <li>• মোডাল ওপেনার</li>
+                </ul>
+            </div>
+
+            <!-- Backend -->
+            <div class="component backend" style="order:2; top:40px;">
+                <h3 style="color:#34d399; margin:0 0 10px 0; font-size:16px;">ব্যাকএন্ড (Python HTTP)</h3>
+                <ul style="margin:0; padding-left:20px; font-size:11px; color:#94a3b8;">
+                    <li>• API সার্ভার (FastAPI)</li>
+                    <li>• নিউজ ফেচিং লজিক</li>
+                    <li>• ডাটা প্রসেসিং</li>
+                    <li>• ক্যাশ ম্যানেজমেন্ট</li>
+                </ul>
+            </div>
+
+            <!-- Database -->
+            <div class="component database" style="order:3; top:80px;">
+                <h3 style="color:#a78bfa; margin:0 0 10px 0; font-size:16px;">ডাটাবেস (JSON ফাইল)</h3>
+                <ul style="margin:0; padding-left:20px; font-size:11px; color:#94a3b8;">
+                    <li>• নিউজ ডেটা স্টোর</li>
+                    <li>• ক্যাটাগরি ম্যাপিং</li>
+                    <li>• ইমেজ পাথ</li>
+                    <li>• মেটাডেটা</li>
+                </ul>
+            </div>
+
+            <!-- External APIs -->
+            <div class="component external" style="order:4; top:120px; min-width:150px;">
+                <h3 style="color:#94a3b8; margin:0 0 10px 0; font-size:16px;">এক্সটার্নাল API</h3>
+                <ul style="margin:0; padding-left:20px; font-size:11px; color:#94a3b8;">
+                    <li>• সংবাদ ডেস্ক</li>
+                    <li>• ছবি সার্ভার</li>
+                    <li>• ভেরিফিকেশন</li>
+                    <li>• লগিং</li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Connections -->
+        <div style="text-align:center; margin-top:30px; font-size:20px; color:#fb923c;">
+            ফ্রন্টএন্ড → ব্যাকএন্ড → ডাটাবেস<br/>
+            <span style="font-size:16px; color:#94a3b8;">এক্সটার্নাল API থেকে নিউজ ডেটা ব্যাকএন্ডে আসে</span>
+        </div>
+
+        <!-- Legend -->
+        <div class="legend">
+            <div class="legend-item legend-frontend">ফ্রন্টএন্ড (সায়ান)</div>
+            <div class="legend-item legend-backend">ব্যাকএন্ড (এমারল্ড)</div>
+            <div class="legend-item legend-database">ডাটাবেস (ভায়োলেট)</div>
+            <div class="legend-item legend-external">এক্সটার্নাল (স্লেট)</div>
+        </div>
+    </div>
+</body>
+</html>

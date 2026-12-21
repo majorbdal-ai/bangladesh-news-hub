@@ -28,7 +28,7 @@
         <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
             <!-- Brand Logo -->
             <div class="flex items-center space-x-3 cursor-pointer" @click="selectedCategory = 'all'; searchQuery = ''">
-                <div class="bg-emerald-600 w-12 h-12 rounded-2xl flex items-center justify-center shadow-lg shadow-emerald-600/30">
+                <div class="bg-black w-12 h-12 rounded-2xl flex items-center justify-center shadow-lg shadow-black/30">
                     <img src="assets/logo-bangladesh-chronicle-white.png" alt="Logo" class="w-8 h-8">
                 </div>
                 <div>
@@ -108,28 +108,31 @@
                     </div>
                 </div>
 
-                <!-- News Grid Cards -->
-                <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+                <!-- News Grid Cards (Modern Magazine Design) -->
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
                     <template x-for="item in visibleNews()" :key="item.id">
-                        <div @click="openModal(item)" class="news-card rounded-3xl overflow-hidden flex flex-col cursor-pointer group">
-                            <div class="h-48 w-full overflow-hidden relative bg-slate-200">
-                                <img x-show="item.image" :src="item.image" :alt="item.title" loading="lazy"
-                                     class="w-full h-full object-cover group-hover:scale-105 transition duration-500"
-                                     @error="item.image = ''">
-                                <div x-show="!item.image" class="w-full h-full flex items-center justify-center bg-emerald-50">
-                                    <i class="text-4xl text-emerald-600" :class="categoryIcon(item.category)"></i>
+                        <div @click="openModal(item)" class="bg-white rounded-3xl border border-slate-200 overflow-hidden hover:border-emerald-500 transition-all duration-300 shadow-sm hover:shadow-xl cursor-pointer group">
+                            <!-- Image -->
+                            <div class="h-52 w-full overflow-hidden bg-slate-100 relative">
+                                <img x-show="item.image" :src="item.image" :alt="item.title" class="w-full h-full object-cover group-hover:scale-105 transition duration-500" @error="item.image = ''">
+                                <div x-show="!item.image" class="w-full h-full flex items-center justify-center bg-emerald-50 text-emerald-600">
+                                    <i class="fa-solid fa-newspaper text-4xl"></i>
                                 </div>
-                                <span class="absolute top-3 left-3 bg-slate-900 text-white text-[11px] font-black px-3 py-1 rounded-full shadow" x-text="lang === 'bn' ? item.categoryBn : categoryEn(item.category)"></span>
                             </div>
-                            <div class="p-6 flex flex-col flex-1">
-                                <h3 class="font-extrabold text-base sm:text-lg leading-snug mb-3 line-clamp-2 text-slate-900 group-hover:text-emerald-700 transition" x-text="item.title"></h3>
-                                <p class="text-sm text-slate-600 leading-relaxed line-clamp-2 mb-6 flex-1" x-text="item.summary"></p>
-                                <div class="flex items-center justify-between text-xs font-bold pt-4 border-t border-slate-100 mt-auto">
-                                    <span class="text-emerald-700 font-extrabold" x-text="item.source"></span>
-                                    <!-- Card Button with BLACK text -->
-                                    <button @click.stop="openModal(item)" class="bg-emerald-500 hover:bg-emerald-600 text-black font-black px-4 py-2 rounded-xl text-xs transition shadow-md cursor-pointer">
-                                        বিস্তারিত পড়ুন
-                                    </button>
+                            <!-- Content -->
+                            <div class="p-5">
+                                <div class="flex items-center justify-between mb-3">
+                                    <div class="flex items-center gap-2">
+                                        <img src="assets/logo-bangladesh-chronicle-white.png" alt="Logo" class="w-5 h-5 rounded bg-black p-0.5">
+                                        <span class="bg-black text-white text-[10px] font-black px-3 py-1 rounded-full uppercase" x-text="item.categoryBn"></span>
+                                    </div>
+                                    <span class="text-[10px] font-black text-slate-400" x-text="item.pubDate"></span>
+                                </div>
+                                <h3 class="text-lg font-black text-slate-900 mb-2 leading-tight line-clamp-2" x-text="item.title"></h3>
+                                <p class="text-slate-600 text-sm leading-relaxed line-clamp-3 mb-4" x-text="item.summary"></p>
+                                <div class="border-t border-slate-100 pt-4 flex items-center justify-between">
+                                    <span class="text-xs font-black text-emerald-600 uppercase" x-text="item.source"></span>
+                                    <span class="text-xs font-black text-slate-400">বিস্তারিত পড়ুন →</span>
                                 </div>
                             </div>
                         </div>
@@ -166,7 +169,8 @@
             <!-- Modal Header -->
             <div class="flex items-center justify-between px-6 py-4 border-b border-slate-200 bg-slate-50">
                 <div class="flex items-center space-x-2">
-                    <span class="bg-emerald-600 text-white text-xs font-black px-3 py-1 rounded-full" x-text="activeArticle ? activeArticle.categoryBn : ''"></span>
+                    <img src="assets/logo-bangladesh-chronicle-white.png" alt="Logo" class="w-6 h-6 rounded bg-black p-0.5">
+                    <span class="bg-emerald-600 text-white text-[10px] font-black px-3 py-1 rounded-full" x-text="activeArticle ? activeArticle.categoryBn : ''"></span>
                     <span class="text-xs font-black text-emerald-800" x-text="activeArticle ? activeArticle.source : ''"></span>
                 </div>
                 <button @click="closeModal()" class="bg-slate-200 hover:bg-slate-300 text-black w-9 h-9 rounded-full flex items-center justify-center font-black transition cursor-pointer">
