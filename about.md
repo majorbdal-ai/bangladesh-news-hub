@@ -10,9 +10,9 @@
 ---
 
 ## 👑 প্রতিষ্ঠাতা ও স্বত্বাধিকারী (Founder & Creator)
-- **প্রজেক্ট লিড ও ডেভেলপার:** **BCF Shamim**
+- **প্রজেক্ট লিড ও ডেভেলপার:** **BCF SHAMIM**
 - **প্ল্যাটফর্ম:** বাংলাদেশ নিউজ হাব (Bangladesh News Hub)
-- **কপিরাইট:** © 2026 BCF Shamim. All rights reserved.
+- **কপিরাইট:** © 2026 BCF SHAMIM. All rights reserved.
 
 ---
 
