@@ -28,8 +28,8 @@
         <div class="max-w-7xl mx-auto flex flex-col sm:flex-row items-center justify-between gap-4">
             <!-- Brand Logo -->
             <div class="flex items-center space-x-3 cursor-pointer" @click="selectedCategory = 'all'; searchQuery = ''">
-                <div class="bg-emerald-600 text-white w-12 h-12 rounded-2xl flex items-center justify-center text-2xl font-black shadow-lg shadow-emerald-600/30">
-                    <i class="fa-solid fa-newspaper"></i>
+                <div class="bg-emerald-600 w-12 h-12 rounded-2xl flex items-center justify-center shadow-lg shadow-emerald-600/30">
+                    <img src="assets/logo-bangladesh-chronicle-white.png" alt="Logo" class="w-8 h-8">
                 </div>
                 <div>
                     <h1 class="text-xl sm:text-2xl font-black tracking-tight text-slate-900 font-serif-title">বাংলাদেশ নিউজ হাব</h1>
@@ -271,8 +271,13 @@
 
                 availableCategories() {
                     const present = new Set(this.newsList.map(n => n.category));
-                    return Object.keys(this.categoryMeta)
-                        .filter(id => present.has(id))
+                    // Always include categories that have news, plus our standard set
+                    const metaIds = Object.keys(this.categoryMeta);
+                    const allIds = new Set([...present, ...metaIds]);
+                    
+                    return Array.from(allIds)
+                        .filter(id => this.categoryMeta[id]) // Only show if we have meta info
+                        .filter(id => this.categoryCount(id) > 0) // Only show if count > 0
                         .map(id => ({
                             id: id,
                             en: this.categoryMeta[id].en,
