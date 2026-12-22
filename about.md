@@ -1,26 +1,24 @@
-# সম্পর্কে (About Bangladesh News Hub)
+# About Bangladesh News Hub
 
-> **"Bangladesh News Hub"** হলো বাংলাদেশের অন্যতম শীর্ষস্থানীয় ও সম্পূর্ণ স্বয়ংক্রিয় রিয়েল-টাইম বাংলা নিউজ অ্যাগ্রিগেটর প্ল্যাটফর্ম। দেশের সম্মানিত সংবাদমাধ্যমগুলোর নির্ভরযোগ্য ফিড থেকে সংবাদ সংগ্রহ করে একটি আধুনিক, দ্রুতগতির এবং বিজ্ঞাপন-মুক্ত পরিবেশে পাঠকদের কাছে পৌঁছে দেওয়াই আমাদের মূল লক্ষ্য।
+**Bangladesh News Hub** is an automated, real-time news aggregation platform designed for Bangladesh. The system continuously fetches and processes news articles from the country's leading media outlets through RSS feeds, providing users with the latest headlines and content in both English and Bengali.
 
----
+## Mission
+Our mission is to provide readers with instant access to the latest news from Bangladesh in a clean, distraction-free environment. The platform delivers real-time updates without unnecessary redirects or intrusive pop-ups, ensuring a seamless reading experience.
 
-## 🎯 আমাদের লক্ষ্য ও উদ্দেশ্য (Our Mission)
-বর্তমান ডিজিটাল যুগে পাঠকদের এক ক্লিকেই দেশের সর্বশেষ খবরাখবর পরিষ্কার এবং ঝামেলাহীনভাবে পড়ার সুযোগ করে দেওয়া। কোনো অপ্রয়োজনীয় এক্সটার্নাল রিডাইরেক্ট বা বিরক্তিকর পপআপ ছাড়াই রিয়েল-টাইম আপডেট প্রদান করা আমাদের প্রধান অঙ্গীকার।
+## Founder
+- **Project Lead & Developer**: BCF Shamim
+- **Platform**: Bangladesh News Hub
+- **Copyright**: © 2026 BCF Shamim. All rights reserved.
 
----
+## Key Features
+1. **Automated Updates**: GitHub Actions fetch news every 5 minutes
+2. **In-Site Reading**: Complete articles available within the platform without external redirects
+3. **Clean Design**: User-friendly interface with excellent contrast and dark theme optimization
+4. **Zero Duplicates**: Intelligent filtering eliminates repeated content and irrelevant images
 
-## 👑 প্রতিষ্ঠাতা ও স্বত্বাধিকারী (Founder & Creator)
-- **প্রজেক্ট লিড ও ডেভেলপার:** **BCF SHAMIM**
-- **প্ল্যাটফর্ম:** বাংলাদেশ নিউজ হাব (Bangladesh News Hub)
-- **কপিরাইট:** © 2026 BCF SHAMIM. All rights reserved.
-
----
-
-## 🚀 মূল বৈশিষ্ট্যসমূহ (Core Highlights)
-1. **স্বয়ংক্রিয় আপডেট (Automated Sync):** GitHub Actions-এর মাধ্যমে প্রতি ৫ মিনিট পর পর নিউজ অটো-আপডেট হয়।
-2. **সম্পূর্ণ পপআপ রিডিং (In-Site Modals):** এক্সটার্নাল লিংকে গিয়ে বিভ্রান্ত না হয়ে সাইটের ভেতরেই সম্পূর্ণ খবর পড়ার সুবিধা।
-3. **পরিচ্ছন্ন ডিজাইন (Clean Tailwind & Alpine UI):** ইউজার-ফ্রেন্ডলি ইন্টারফেস, চমৎকার কন্ট্রাস্ট এবং ডার্ক-থিম অপ্টিমাইজেশন।
-4. **জিরো ডুপ্লিকেট পলিসি:** বুদ্ধিমান ফিল্টারিংয়ের মাধ্যমে একই খবরের পুনরাবৃত্তি ও অপ্রাসঙ্গিক ইমেজ সম্পূর্ণ বর্জন করা হয়।
+Bangladesh News Hub is committed to delivering truth and speed in news reporting, always standing by its readers.
 
 ---
-*আপনার আস্থায় বাংলাদেশ নিউজ হাব — সত্য ও দ্রুততার সাথে সবসময় পাশে।*
+
+*Last updated: December 2026*
+*Version: 1.0.0*

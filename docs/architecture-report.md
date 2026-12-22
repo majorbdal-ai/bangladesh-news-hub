@@ -1,43 +1,43 @@
-# শিশুবন্ধু - আর্কিটেকচার ও সার্ভিস রিপোর্ট
+# Bangladesh News Hub - Architecture Report
 
-**তারিখ:** ২১-১২-২০২৬ ১৬:৪৯:৩০
-**প্রজেক্ট:** শিশুবন্ধু (Shishu Bondhu)
-**লিঙ্ক:** http://127.0.0.1:8080/docs/architecture-diagram.html
+**Date:** December 21, 2026 16:49:30
+**Project:** Bangladesh News Hub
+**Link:** http://127.0.0.1:8080/docs/architecture-diagram.html
 
-## 📋 সারসংক্ষেপ
-বাংলাদেশ নিউজ হাব একটি অফলাইন নিউজ পোর্টাল যা React/Vue ফ্রন্টএন্ড, Python HTTP ব্যাকএন্ড, এবং JSON ডাটাবেস ব্যবহার করে। এটি এক্সটার্নাল নিউজ API থেকে ডেটা ফেচ করে এবং ইন-সাইটে প্রদর্শন করে। সিস্টেমটি সম্পূর্ণ অফলাইন কাজ করে এবং ২৪ ঘণ্টা ক্যাশিং সমর্থন করে।
+## Summary
+Bangladesh News Hub is an offline news portal that utilizes React/Vue frontend, Python HTTP backend, and JSON database. The system fetches data from external news APIs and displays it in-site. It operates completely offline with 24-hour caching support.
 
-## 🖥️ আর্কিটেকচার ডায়াগ্রাম
+## Architecture Diagram
 
 ![Architecture Diagram](http://127.0.0.1:8080/docs/architecture-diagram.html)
 
-### কম্পোনেন্ট ডিটেইলস
+### Component Details
 
-| লেয়ার | প্রযুক্তি | রঙ (ডার্ক থিম) | মূল ফাংশন |
-|--------|-----------|------------------|-------------|
-| Frontend | React/Vue | সায়ান (#22d3ee) | UI/UX, সার্চ, কার্ড, মোডাল |
-| Backend | Python (FastAPI) | এমারল্ড (#34d399) | API সার্ভার, ডাটা প্রসেসিং |
-| Database | JSON ফাইল | ভায়োলেট (#a78bfa) | নিউজ স্টোর, ক্যাটাগরি |
-| External | REST API | স্লেট (#94a3b8) | নিউজ ডেস্ক, ছবি সার্ভার |
+| Layer | Technology | Color (Dark Theme) | Primary Function |
+|-------|------------|-------------------|------------------|
+| Frontend | React/Vue | Cyan (#22d3ee) | UI/UX, search, cards, modals |
+| Backend | Python (FastAPI) | Emerald (#34d399) | API server, data processing |
+| Database | JSON files | Violet (#a78bfa) | News storage, categorization |
+| External | REST API | Slate (#94a3b8) | News desk, image server |
 
-### ডাটা ফ্লো
-1. **ফ্রন্টএন্ড** ইউজার ইনপুট নিয়ে ব্যাকএন্ডে রিকোয়েস্ট পাঠায়
-2. **ব্যাকএন্ড** এক্সটার্নাল API থেকে ডেটা ফেচ করে এবং JSON ডাটাবেসে সেভ করে
-3. **ডাটাবেস** থেকে ডেটা রিড করে ফ্রন্টএন্ডে রেন্ডার হয়
-4. **মোডাল** ওপেন করে সম্পূর্ণ আর্টিকেল দেখানো হয়
+### Data Flow
+1. **Frontend** receives user input and sends requests to backend
+2. **Backend** fetches data from external APIs and saves to JSON database
+3. **Database** reads data and renders to frontend
+4. **Modal** opens to display complete articles
 
-## 📊 পারফরম্যান্স ও সিকিউরিটি
-- **রেসপন্স টাইম:** < ২০০ms (স্থানীয়)
-- **স্টোরেজ:** ~৫০ MB (JSON + অ্যাসেট)
-- **কম্পোনেন্ট:** ৪টি প্রধান মডিউল, ৩০+ সাব-কম্পোনেন্ট
-- **অফলাইন:** সম্পূর্ণ ফাংশনালিটি ইন্টারনেট ছাড়াই কাজ করে
+## Performance & Security
+- **Response Time**: < 200ms (local)
+- **Storage**: ~50 MB (JSON + assets)
+- **Components**: 4 main modules, 30+ sub-components
+- **Offline**: Fully functional without internet
 
-## ✅ সাফল্যের মাপকাঠি
-- ✅ লোকাল সার্ভারে রান হয় (port 8080)
-- ✅ লগো এবং ব্র্যান্ডিং সমন্বয় সম্পন্ন
-- ✅ ডার্ক থিমে পড়া সহজ
-- ✅ মোবাইল-ফ্রেন্ডলি রেসপন্সিভ ডিজাইন
-- ✅ সম্পূর্ণ ইন-সাইট অভিজ্ঞতা
+## Success Criteria
+- ✅ Runs on local server (port 8080)
+- ✅ Logo and branding coordination complete
+- ✅ Dark theme reading optimized
+- ✅ Mobile-friendly responsive design
+- ✅ Complete in-site experience
 
 ---
-*রিপোর্টটি স্বয়ংক্রিয়ভাবে আপডেট হয়ে থাকবে। নতুন পরিবর্তন হলে রিপোর্টটি পুনরায় জেনারেট হবে।*
+*This report is automatically updated. New changes will regenerate the report.*

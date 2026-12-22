@@ -1,8 +1,12 @@
-name: Daily Cleanup
+name: Daily News Cleanup
+
+# This workflow automatically cleans up old news articles and image references
+# to maintain optimal storage usage and prevent data bloat.
 
 on:
   schedule:
-    - cron: "0 20 * * *" # 02:00 AM Dhaka
+    # Runs daily at 02:00 AM Dhaka time (UTC+6)
+    - cron: "0 20 * * *"
   workflow_dispatch:
 
 concurrency:
@@ -15,14 +19,17 @@ jobs:
     permissions:
       contents: write
     steps:
-      - uses: actions/checkout@v4
-      - name: Setup Node
+      - name: Checkout repository
+        uses: actions/checkout@v4
+      - name: Setup Node.js
         uses: actions/setup-node@v4
         with:
           node-version: "22"
-      - run: npm ci
-      - run: node scripts/cleanup.mjs
-      - name: Commit changes
+      - name: Install dependencies
+        run: npm ci
+      - name: Run cleanup script
+        run: node scripts/cleanup.mjs
+      - name: Commit and push changes
         run: |
           git config --global user.name "GitHub Action"
           git config --global user.email "action@github.com"
