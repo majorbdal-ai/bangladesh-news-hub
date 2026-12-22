@@ -1,0 +1,15 @@
+{
+  "name": "bangladesh-news-hub",
+  "version": "1.0.0",
+  "description": "Bangladesh News Hub - Automated Real-Time News Platform",
+  "main": "index.html",
+  "scripts": {
+    "fetch": "node scripts/fetch-news.mjs",
+    "cleanup": "node scripts/cleanup.mjs"
+  },
+  "dependencies": {
+    "luxon": "^3.7.2"
+  },
+  "author": "BCF Shamim",
+  "license": "MIT"
+}

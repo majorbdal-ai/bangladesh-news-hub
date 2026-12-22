@@ -1,7 +1,5 @@
 node_modules/
 data/*.bak
-data/*.tmp
 logs/
-*.log
 tmp_b64.txt
-.DS_Store
+.env
