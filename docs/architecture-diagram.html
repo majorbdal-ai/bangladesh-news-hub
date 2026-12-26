@@ -1,90 +1,270 @@
 <!DOCTYPE html>
-<html lang="bn" style="margin:0; padding:0; background:#020617; font-family: 'JetBrains Mono', monospace; overflow:hidden">
+<html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <title>বাংলাদেশ নিউজ হাব - আর্কিটেকচার ডায়াগ্রাম</title>
-    <style>
-        body { margin:0; background:#020617; color:#e2e8f0; display:flex; flex-direction:column; align-items:center; justify-content:center; min-height:100vh; }
-        .container { width:90%; max-width:1200px; background:#0f172a; border:1px solid #1e293b; border-radius:12px; padding:20px; box-shadow:0 20px 40px rgba(0,0,0,0.3); }
-        h1 { text-align:center; color:#22d3ee; margin-bottom:30px; font-size:24px; }
-        .diagram { display:flex; flex-wrap:wrap; gap:40px; justify-content:center; align-items:flex-start; }
-        .component { background:rgba(8,51,68,0.4); border:1.5px solid #22d3ee; border-radius:8px; padding:20px; min-width:200px; position:relative; }
-        .backend { background:rgba(6,78,59,0.4); border-color:#34d399; }
-        .database { background:rgba(76,29,149,0.4); border-color:#a78bfa; }
-        .external { background:rgba(30,41,59,0.5); border-color:#94a3b8; }
-        .arrow { position:absolute; font-size:32px; color:#fb923c; }
-        .legend { margin-top:40px; padding:20px; background:#1e293b; border-radius:8px; }
-        .legend-item { display:inline-block; margin:0 15px; padding:8px 12px; border-radius:4px; font-size:12px; }
-        .frontend { background:rgba(8,51,68,0.4); border-color:#22d3ee; }
-        .legend-frontend { background:rgba(8,51,68,0.4); border:1px solid #22d3ee; }
-        .legend-backend { background:rgba(6,78,59,0.4); border:1px solid #34d399; }
-        .legend-database { background:rgba(76,29,149,0.4); border:1px solid #a78bfa; }
-        .legend-external { background:rgba(30,41,59,0.5); border:1px solid #94a3b8; }
-        .connection { color:#fb923c; font-size:24px; margin:0 10px; }
-    </style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bangladesh News Hub Architecture</title>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+    
+    body {
+      font-family: 'JetBrains Mono', monospace;
+      background: #020617;
+      min-height: 100vh;
+      padding: 2rem;
+      color: white;
+    }
+    
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+    }
+    
+    .header {
+      margin-bottom: 2rem;
+    }
+    
+    .header-row {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+      margin-bottom: 0.5rem;
+    }
+    
+    .pulse-dot {
+      width: 12px;
+      height: 12px;
+      background: #34d399;
+      border-radius: 50%;
+      animation: pulse 2s infinite;
+    }
+    
+    @keyframes pulse {
+      0%, 100% { opacity: 1; transform: scale(1); }
+      50% { opacity: 0.5; transform: scale(0.9); }
+    }
+    
+    h1 {
+      font-size: 1.5rem;
+      font-weight: 700;
+      letter-spacing: -0.025em;
+    }
+    
+    .subtitle {
+      color: #94a3b8;
+      font-size: 0.875rem;
+      margin-left: 1.75rem;
+    }
+    
+    .diagram-container {
+      background: rgba(15, 23, 42, 0.5);
+      border-radius: 1rem;
+      border: 1px solid #1e293b;
+      padding: 1.5rem;
+      overflow-x: auto;
+    }
+    
+    svg {
+      width: 100%;
+      min-width: 1000px;
+      display: block;
+    }
+    
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1rem;
+      margin-top: 2rem;
+    }
+    
+    .card {
+      background: rgba(15, 23, 42, 0.5);
+      border-radius: 0.75rem;
+      border: 1px solid #1e293b;
+      padding: 1.25rem;
+    }
+    
+    .card-header {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.75rem;
+    }
+    
+    .card-dot {
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+    }
+    
+    .card-dot.cyan { background: #22d3ee; }
+    .card-dot.emerald { background: #34d399; }
+    .card-dot.violet { background: #a78bfa; }
+    .card-dot.amber { background: #fbbf24; }
+    .card-dot.rose { background: #fb7185; }
+    
+    .card h3 {
+      font-size: 0.875rem;
+      font-weight: 600;
+    }
+    
+    .card ul {
+      list-style: none;
+      color: #94a3b8;
+      font-size: 0.75rem;
+    }
+    
+    .card li {
+      margin-bottom: 0.375rem;
+    }
+    
+    .footer {
+      text-align: center;
+      margin-top: 1.5rem;
+      color: #475569;
+      font-size: 0.75rem;
+    }
+  </style>
 </head>
 <body>
-    <div class="container">
-        <h1>বাংলাদেশ নিউজ হাব - আর্কিটেকচার ডায়াগ্রাম</h1>
-        <div class="diagram">
-            <!-- Frontend -->
-            <div class="component frontend" style="order:1; top:0;">
-                <h3 style="color:#22d3ee; margin:0 0 10px 0; font-size:16px;">ফ্রন্টএন্ড (React/Vue)</h3>
-                <ul style="margin:0; padding-left:20px; font-size:11px; color:#94a3b8;">
-                    <li>• UI/UX ইন্টারফেস</li>
-                    <li>• রিয়েল-টাইম সার্চ</li>
-                    <li>• নিউজ কার্ড ডিসপ্লে</li>
-                    <li>• মোডাল ওপেনার</li>
-                </ul>
-            </div>
+  <div class="container">
+    <div class="header">
+      <div class="header-row">
+        <div class="pulse-dot"></div>
+        <h1>Bangladesh News Hub Architecture</h1>
+      </div>
+      <p class="subtitle">Automated, Real-time News Aggregator & PWA Platform</p>
+    </div>
 
-            <!-- Backend -->
-            <div class="component backend" style="order:2; top:40px;">
-                <h3 style="color:#34d399; margin:0 0 10px 0; font-size:16px;">ব্যাকএন্ড (Python HTTP)</h3>
-                <ul style="margin:0; padding-left:20px; font-size:11px; color:#94a3b8;">
-                    <li>• API সার্ভার (FastAPI)</li>
-                    <li>• নিউজ ফেচিং লজিক</li>
-                    <li>• ডাটা প্রসেসিং</li>
-                    <li>• ক্যাশ ম্যানেজমেন্ট</li>
-                </ul>
-            </div>
+    <div class="diagram-container">
+      <svg viewBox="0 0 1100 600">
+        <defs>
+          <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
+            <polygon points="0 0, 10 3.5, 0 7" fill="#64748b" />
+          </marker>
+          <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+            <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.5"/>
+          </pattern>
+        </defs>
 
-            <!-- Database -->
-            <div class="component database" style="order:3; top:80px;">
-                <h3 style="color:#a78bfa; margin:0 0 10px 0; font-size:16px;">ডাটাবেস (JSON ফাইল)</h3>
-                <ul style="margin:0; padding-left:20px; font-size:11px; color:#94a3b8;">
-                    <li>• নিউজ ডেটা স্টোর</li>
-                    <li>• ক্যাটাগরি ম্যাপিং</li>
-                    <li>• ইমেজ পাথ</li>
-                    <li>• মেটাডেটা</li>
-                </ul>
-            </div>
+        <rect width="100%" height="100%" fill="url(#grid)" />
 
-            <!-- External APIs -->
-            <div class="component external" style="order:4; top:120px; min-width:150px;">
-                <h3 style="color:#94a3b8; margin:0 0 10px 0; font-size:16px;">এক্সটার্নাল API</h3>
-                <ul style="margin:0; padding-left:20px; font-size:11px; color:#94a3b8;">
-                    <li>• সংবাদ ডেস্ক</li>
-                    <li>• ছবি সার্ভার</li>
-                    <li>• ভেরিফিকেশন</li>
-                    <li>• লগিং</li>
-                </ul>
-            </div>
-        </div>
+        <!-- External Sources -->
+        <rect x="50" y="50" width="160" height="180" rx="8" fill="rgba(30, 41, 59, 0.3)" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4,4"/>
+        <text x="60" y="68" fill="#94a3b8" font-size="10" font-weight="600">News Sources (RSS)</text>
+        
+        <rect x="70" y="80" width="120" height="30" rx="4" fill="rgba(30, 41, 59, 0.5)" stroke="#94a3b8" stroke-width="1"/>
+        <text x="130" y="100" fill="white" font-size="9" text-anchor="middle">Prothom Alo</text>
+        
+        <rect x="70" y="120" width="120" height="30" rx="4" fill="rgba(30, 41, 59, 0.5)" stroke="#94a3b8" stroke-width="1"/>
+        <text x="130" y="140" fill="white" font-size="9" text-anchor="middle">BBC Bangla</text>
+        
+        <rect x="70" y="160" width="120" height="30" rx="4" fill="rgba(30, 41, 59, 0.5)" stroke="#94a3b8" stroke-width="1"/>
+        <text x="130" y="180" fill="white" font-size="9" text-anchor="middle">Ittefaq / Others</text>
 
-        <!-- Connections -->
-        <div style="text-align:center; margin-top:30px; font-size:20px; color:#fb923c;">
-            ফ্রন্টএন্ড → ব্যাকএন্ড → ডাটাবেস<br/>
-            <span style="font-size:16px; color:#94a3b8;">এক্সটার্নাল API থেকে নিউজ ডেটা ব্যাকএন্ডে আসে</span>
-        </div>
+        <!-- Automation Layer -->
+        <rect x="280" y="40" width="300" height="520" rx="12" fill="rgba(251, 191, 36, 0.05)" stroke="#fbbf24" stroke-width="1" stroke-dasharray="8,4"/>
+        <text x="292" y="58" fill="#fbbf24" font-size="10" font-weight="600">GitHub Infrastructure (Actions & Pages)</text>
+
+        <!-- Fetch Script -->
+        <rect x="330" y="100" width="200" height="80" rx="6" fill="rgba(6, 78, 59, 0.4)" stroke="#34d399" stroke-width="1.5"/>
+        <text x="430" y="125" fill="white" font-size="11" font-weight="600" text-anchor="middle">Fetch & Process</text>
+        <text x="430" y="145" fill="#94a3b8" font-size="9" text-anchor="middle">scripts/fetch-news.mjs</text>
+        <text x="430" y="160" fill="#34d399" font-size="8" text-anchor="middle">Node.js (5 min interval)</text>
+
+        <!-- Storage -->
+        <rect x="330" y="240" width="200" height="120" rx="6" fill="rgba(76, 29, 149, 0.4)" stroke="#a78bfa" stroke-width="1.5"/>
+        <text x="430" y="265" fill="white" font-size="11" font-weight="600" text-anchor="middle">Flat-File DB</text>
+        <text x="430" y="285" fill="#94a3b8" font-size="9" text-anchor="middle">data/news.json</text>
+        <text x="430" y="305" fill="#94a3b8" font-size="9" text-anchor="middle">data/used-images.json</text>
+        <text x="430" y="340" fill="#a78bfa" font-size="8" text-anchor="middle">Git-backed Versioning</text>
+
+        <!-- Static Site -->
+        <rect x="330" y="420" width="200" height="80" rx="6" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1.5"/>
+        <text x="430" y="445" fill="white" font-size="11" font-weight="600" text-anchor="middle">Web Frontend</text>
+        <text x="430" y="465" fill="#94a3b8" font-size="9" text-anchor="middle">index.html (Alpine.js + TW)</text>
+        <text x="430" y="485" fill="#22d3ee" font-size="8" text-anchor="middle">GitHub Pages Deployment</text>
+
+        <!-- Client Layer -->
+        <rect x="750" y="420" width="160" height="80" rx="6" fill="rgba(30, 41, 59, 0.5)" stroke="#94a3b8" stroke-width="1.5"/>
+        <text x="830" y="455" fill="white" font-size="11" font-weight="600" text-anchor="middle">Users / PWA</text>
+        <text x="830" y="475" fill="#94a3b8" font-size="9" text-anchor="middle">BangladeshNewsHub.com</text>
+
+        <!-- Arrows -->
+        <line x1="210" y1="140" x2="322" y2="140" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+        <text x="266" y="135" fill="#94a3b8" font-size="8" text-anchor="middle">RSS Pull</text>
+
+        <line x1="430" y1="180" x2="430" y2="232" stroke="#34d399" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+        <text x="445" y="210" fill="#94a3b8" font-size="8">Deduplication</text>
+
+        <line x1="430" y1="360" x2="430" y2="412" stroke="#a78bfa" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+        <text x="445" y="390" fill="#94a3b8" font-size="8">JSON Injection</text>
+
+        <line x1="530" y1="460" x2="742" y2="460" stroke="#22d3ee" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+        <text x="636" y="455" fill="#94a3b8" font-size="8" text-anchor="middle">HTTPS / CDN</text>
 
         <!-- Legend -->
-        <div class="legend">
-            <div class="legend-item legend-frontend">ফ্রন্টএন্ড (সায়ান)</div>
-            <div class="legend-item legend-backend">ব্যাকএন্ড (এমারল্ড)</div>
-            <div class="legend-item legend-database">ডাটাবেস (ভায়োলেট)</div>
-            <div class="legend-item legend-external">এক্সটার্নাল (স্লেট)</div>
-        </div>
+        <text x="750" y="70" fill="white" font-size="10" font-weight="600">Legend</text>
+        <rect x="750" y="82" width="16" height="10" rx="2" fill="rgba(8, 51, 68, 0.4)" stroke="#22d3ee" stroke-width="1"/>
+        <text x="772" y="90" fill="#94a3b8" font-size="8">Frontend (UI)</text>
+        <rect x="750" y="98" width="16" height="10" rx="2" fill="rgba(6, 78, 59, 0.4)" stroke="#34d399" stroke-width="1"/>
+        <text x="772" y="106" fill="#94a3b8" font-size="8">Automation (Node.js)</text>
+        <rect x="750" y="114" width="16" height="10" rx="2" fill="rgba(76, 29, 149, 0.4)" stroke="#a78bfa" stroke-width="1"/>
+        <text x="772" y="122" fill="#94a3b8" font-size="8">Flat-File DB (JSON)</text>
+        <rect x="750" y="130" width="16" height="10" rx="2" fill="rgba(251, 191, 36, 0.05)" stroke="#fbbf24" stroke-width="1" stroke-dasharray="3,3"/>
+        <text x="772" y="138" fill="#94a3b8" font-size="8">Infrastructure Boundary</text>
+      </svg>
     </div>
+
+    <div class="cards">
+      <div class="card">
+        <div class="card-header">
+          <div class="card-dot emerald"></div>
+          <h3>24/7 Automation</h3>
+        </div>
+        <ul>
+          <li>• GitHub Actions pipeline</li>
+          <li>• 5-minute interval syncing</li>
+          <li>• Multi-source RSS processing</li>
+          <li>• Automated Image Pruning</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="card-dot violet"></div>
+          <h3>Static Data Persistence</h3>
+        </div>
+        <ul>
+          <li>• Zero database architecture</li>
+          <li>• JSON-based storage layer</li>
+          <li>• Automatic Git commits</li>
+          <li>• used-images.json tracking</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <div class="card-header">
+          <div class="card-dot cyan"></div>
+          <h3>Zero-Overhead Frontend</h3>
+        </div>
+        <ul>
+          <li>• Pure Alpine.js logic</li>
+          <li>• Tailwind CSS v2.2 styling</li>
+          <li>• Fast GitHub Pages hosting</li>
+          <li>• Fully Offline/PWA capable</li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="footer">
+      © 2026 Bangladesh News Hub • Built by BCF Shamim • Autonomous News Engine
+    </p>
+  </div>
 </body>
 </html>
