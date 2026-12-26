@@ -1,4 +1,7 @@
-# About Bangladesh News Hub
+# 📰 Bangladesh News Hub (Bangladesh News Hub)
+
+[![Version: 1.0.0](https://img.shields.io/badge/Version-1.0.0-brightgreen)  ![Version (বাংলা): ১.০.০](https://img.shields.io/badge/Version-1.0.0-brightgreen)](https://img.shields.io/badge/Version-1.0.0-brightgreen)
+
 
 **Bangladesh News Hub** is an automated, real-time news aggregation platform designed for Bangladesh. The system continuously fetches and processes news articles from the country's leading media outlets through RSS feeds, providing users with the latest headlines and content in both English and Bengali.
 
