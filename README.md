@@ -2,7 +2,8 @@
 ## 🚀 Ultimate HD Real-Time News Platform
 
 [![Status: Production Ready](https://img.shields.io/badge/Status-Production%20Ready-brightgreen)](https://majorbdal-ai.github.io/bangladesh-news-hub/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-blue)](https://opensource.org/licenses/MIT)
+[![Version: 1.0.0](https://img.shields.io/badge/Version-1.0.0-brightgreen)  ![Version (বাংলা): ১.০.০](https://img.shields.io/badge/Version-1.0.0-brightgreen)
+![License: MIT](https://img.shields.io/badge/License-MIT-blue)](https://opensource.org/licenses/MIT)
 [![Owner: BCF Shamim](https://img.shields.io/badge/Owner-BCF%20Shamim-orange)]()
 
 ---
@@ -68,4 +69,4 @@ Built purely with Node.js and Tailwind CSS (zero external npm overhead), ensurin
 ---
 
 *© Bangladesh News Hub — All rights reserved.*
-*Last updated: December 2026 | Version: 1.0.0*
+* Version: 1.0.0 | [License: MIT](https://opensource.org/licenses/MIT)
