@@ -1,8 +1,23 @@
 {
-  "generatedAt": "2027-01-01T22:21:57.324Z",
+  "generatedAt": "2027-01-02T00:23:58.058Z",
   "totalSources": 7,
   "count": 150,
   "items": [
+    {
+      "id": 1798850031810,
+      "title": "ইরানে আবার বড় ধরনের হামলা যুক্তরাষ্ট্র–ইসরায়েলের",
+      "category": "national",
+      "categoryBn": "জাতীয়",
+      "subCategory": "জাতীয়",
+      "status": "UPDATE",
+      "author": "বাংলাদেশ নিউজ হাব ডেস্ক",
+      "pubDate": "2027-01-01T23:46:43.000Z",
+      "readTime": "৩ মিনিট",
+      "summary": "তেহরান ছাড়াও মাশহাদ, ইসফাহান, কারাজ ও কোম শহরে বিস্ফোরণের খবর পাওয়া গেছে। তেহরানের আকাশ প্রতিরক্ষাব্যবস্থা সক্রিয় করা হয়েছে বলে জানিয়েছে ইরানের একাধিক সংবাদমাধ্যম।",
+      "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> তেহরান ছাড়াও মাশহাদ, ইসফাহান, কারাজ ও কোম শহরে বিস্ফোরণের খবর পাওয়া গেছে। তেহরানের আকাশ প্রতিরক্ষাব্যবস্থা সক্রিয় করা হয়েছে বলে জানিয়েছে ইরানের একাধিক সংবাদমাধ্যম।</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
+      "image": "https://media.prothomalo.com/prothomalo-bangla/2027-01-01/3zlzsjw5/A-view-of-Tehran.jpg",
+      "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
+    },
     {
       "id": 1798843107490,
       "title": "হাসপাতালে সংসদ সদস্য সেলিম রেজাকে দেখতে গেলেন প্রধানমন্ত্রীর চিকিৎসক",
@@ -169,6 +184,21 @@
       "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
     },
     {
+      "id": 1798850129005,
+      "title": "কৃষিগুচ্ছের ভর্তি পরীক্ষায় ডিভাইসে জালিয়াতির পরিকল্পনা, হোতাসহ গ্রেপ্তার ২",
+      "category": "education",
+      "categoryBn": "শিক্ষা",
+      "subCategory": "শিক্ষা",
+      "status": "UPDATE",
+      "author": "বাংলাদেশ নিউজ হাব ডেস্ক",
+      "pubDate": "2027-01-01T20:32:08.000Z",
+      "readTime": "৩ মিনিট",
+      "summary": "জিজ্ঞাসাবাদে ডিভাইস সরবরাহকারী সিন্ডিকেট সম্পর্কে গুরুত্বপূর্ণ তথ্য পাওয়া গেছে বলে জানিয়েছে ডিবি। এ ঘটনায় গ্রেপ্তার ব্যক্তিদের বিরুদ্ধে আইনি ব্যবস্থা নেওয়ার প্রক্রিয়া চলছে।",
+      "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> জিজ্ঞাসাবাদে ডিভাইস সরবরাহকারী সিন্ডিকেট সম্পর্কে গুরুত্বপূর্ণ তথ্য পাওয়া গেছে বলে জানিয়েছে ডিবি। এ ঘটনায় গ্রেপ্তার ব্যক্তিদের বিরুদ্ধে আইনি ব্যবস্থা নেওয়ার প্রক্রিয়া চলছে।</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
+      "image": "https://images.unsplash.com/photo-1523050854058-8df90110c9f1?auto=format&fit=crop&w=1200&q=80",
+      "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
+    },
+    {
       "id": 1798842557287,
       "title": "কৃষিগুচ্ছের ভর্তি পরীক্ষায় ডিভাইসে জালিয়াতির পরিকল্পনা, হোতাসহ গ্রেপ্তার ���",
       "category": "education",
@@ -259,6 +289,21 @@
       "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
     },
     {
+      "id": 1798849560516,
+      "title": "২০২৬ সালে বাংলা উইকিপিডিয়ায় সবচেয়ে বেশি পঠিত ১০ নিবন্ধ",
+      "category": "politics",
+      "categoryBn": "রাজনীতি",
+      "subCategory": "রাজনীতি",
+      "status": "UPDATE",
+      "author": "বাংলাদেশ নিউজ হাব ডেস্ক",
+      "pubDate": "2027-01-01T19:27:34.000Z",
+      "readTime": "৩ মিনিট",
+      "summary": "বিদায়ী ২০২৬ সালে বাংলা উইকিপিডিয়ায় সবচেয়ে বেশি পড়া হয়েছে ভারতের রাজনীতিবিদ শ্যামাপ্রসাদ মুখোপাধ্যায়কে নিয়ে লেখা নিবন্ধ। এরপরই রয়েছে বাংলাদেশের ত্রয়োদশ...",
+      "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> বিদায়ী ২০২৬ সালে বাংলা উইকিপিডিয়ায় সবচেয়ে বেশি পড়া হয়েছে ভারতের রাজনীতিবিদ শ্যামাপ্রসাদ মুখোপাধ্যায়কে নিয়ে লেখা নিবন্ধ। এরপরই রয়েছে বাংলাদেশের ত্রয়োদশ...</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
+      "image": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?auto=format&fit=crop&w=1200&q=80",
+      "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
+    },
+    {
       "id": 1798843032636,
       "title": "২০২৬ সালে বাংলা উইকিপিডিয়ায় ���বচেয়ে বেশি পঠিত ১০ নিবন্ধ",
       "category": "politics",
@@ -271,6 +316,21 @@
       "summary": "বিদায়ী ২০২৬ সালে বাংলা উইকিপিডিয়ায় সবচেয়ে বেশি পড়া হয়েছে ভারতের রাজনীতিবিদ শ্যামাপ্রসাদ মুখোপাধ্যায়কে নিয়ে লেখা নিবন্ধ। এরপরই রয়েছে বাংলাদেশের ত্রয়োদশ...",
       "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> বিদায়ী ২০২৬ সালে বাংলা উইকিপিডিয়ায় সবচেয়ে বেশি পড়া হয়েছে ভারতের রাজনীতিবিদ শ্যামাপ্রসাদ মুখোপাধ্যায়কে নিয়ে লেখা নিবন্ধ। এরপরই রয়েছে বাংলাদেশের ত্রয়োদশ...</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
       "image": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?auto=format&fit=crop&w=1200&q=80",
+      "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
+    },
+    {
+      "id": 1798849731878,
+      "title": "গোপালগঞ্জে সংঘর্ষ-গুলি, নিহত ৬, অনির্দিষ্টকালের ��ন্য ১৪৪ ধারা জারি",
+      "category": "health",
+      "categoryBn": "স্বাস্থ্য",
+      "subCategory": "স্বাস্থ্য",
+      "status": "UPDATE",
+      "author": "বাংলাদেশ নিউজ হাব ডেস্ক",
+      "pubDate": "2027-01-01T19:23:49.000Z",
+      "readTime": "৩ মিনিট",
+      "summary": "হাসপাতালে আসা স্বজনদের ভাষ্য, টুঙ্গিপাড়ার সংঘর্ষের ঘটনায় একজন ও শহরের বিভিন্নস্থানে সংঘর্ষের ঘটনায় অন্তত তিনজন গুলিবিদ্ধ হয়ে নিহত হয়েছেন।",
+      "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> হাসপাতালে আসা স্বজনদের ভাষ্য, টুঙ্গিপাড়ার সংঘর্ষের ঘটনায় একজন ও শহরের বিভিন্নস্থানে সংঘর্ষের ঘটনায় অন্তত তিনজন গুলিবিদ্ধ হয়ে নিহত হয়েছেন।</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
+      "image": "https://images.unsplash.com/photo-1505751172876-fa1923c5c528?auto=format&fit=crop&w=1200&q=80",
       "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
     },
     {
@@ -589,6 +649,21 @@
       "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
     },
     {
+      "id": 1798849599680,
+      "title": "পাংশায় বিএনপি নেতা হত্��া, ৩৪ জনের নাম উল্লেখ করে মামলা",
+      "category": "politics",
+      "categoryBn": "রাজনীতি",
+      "subCategory": "রাজনীতি",
+      "status": "UPDATE",
+      "author": "বাংলাদেশ নিউজ হাব ডেস্ক",
+      "pubDate": "2027-01-01T16:57:12.000Z",
+      "readTime": "৩ মিনিট",
+      "summary": "পাংশায় বিএনপি নেতা হত্যা, ৩৪ জনের নাম উল্লেখ করে মামলা",
+      "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> পাংশায় বিএনপি নেতা হত্যা, ৩৪ জনের নাম উল্লেখ করে মামলা</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
+      "image": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?auto=format&fit=crop&w=1200&q=80",
+      "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
+    },
+    {
       "id": 1798829042798,
       "title": "পাংশায় বিএনপি নেতা হত্যা, ৩৪ জনের নাম উল্লেখ করে মামলা",
       "category": "politics",
@@ -661,6 +736,21 @@
       "summary": "টাঙ্গাইলের সখীপুরে ২০ হাজার টাকার জন্য নীরব হোসেন (১৩) নামে এক কিশোরকে মারধর করে হত্যার অভিযোগ উঠেছে তার বাবা সোহেল মিয়ার (৪০) বিরুদ্ধে...",
       "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> টাঙ্গাইলের সখীপুরে ২০ হাজার টাকার জন্য নীরব হোসেন (১৩) নামে এক কিশোরকে মারধর করে হত্যার অভিযোগ উঠেছে তার বাবা সোহেল মিয়ার (৪০) বিরুদ্ধে...</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
       "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80",
+      "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
+    },
+    {
+      "id": 1798850269233,
+      "title": "হাসিনাপু���্রের বক্তব্য দেশদ্রোহিতার শামিল: পররাষ্ট্র প্রতিমন্ত্রী",
+      "category": "politics",
+      "categoryBn": "রাজনীতি",
+      "subCategory": "রাজনীতি",
+      "status": "UPDATE",
+      "author": "বাংলাদেশ নিউজ হাব ডেস্ক",
+      "pubDate": "2027-01-01T16:44:55.000Z",
+      "readTime": "৩ মিনিট",
+      "summary": "হাসিনাপুত্রের বক্তব্য দেশদ্রোহিতার শামিল: পররাষ্ট্র প্রতিমন্ত্রী",
+      "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> হাসিনাপুত্রের বক্তব্য দেশদ্রোহিতার শামিল: পররাষ্ট্র প্রতিমন্ত্রী</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
+      "image": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?auto=format&fit=crop&w=1200&q=80",
       "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
     },
     {
@@ -1684,6 +1774,21 @@
       "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
     },
     {
+      "id": 1798850286435,
+      "title": "‘গোপালগঞ্জে যৌথ বাহি���ী চারদিক থেকে ঘিরে ফেলেছে; আত্মসমর্পণ করাই শ্রেয়’",
+      "category": "national",
+      "categoryBn": "জাতীয়",
+      "subCategory": "জাতীয়",
+      "status": "UPDATE",
+      "author": "বাংলাদেশ নিউজ হাব ডেস্ক",
+      "pubDate": "2027-01-01T14:00:08.000Z",
+      "readTime": "৩ মিনিট",
+      "summary": "‘গোপালগঞ্জে যৌথ বাহিনী চারদিক থেকে ঘিরে ফেলেছে; আত্মসমর্পণ করাই শ্রেয়’",
+      "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> ‘গোপালগঞ্জে যৌথ বাহিনী চারদিক থেকে ঘিরে ফেলেছে; আত্মসমর্পণ করাই শ্রেয়’</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
+      "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80",
+      "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
+    },
+    {
       "id": 1798820228804,
       "title": "‘গোপালগঞ্জে যৌথ বাহিনী চারদিক থেকে ঘিরে ফেলেছে; আত্মসমর্পণ করাই শ্রেয়’",
       "category": "national",
@@ -2146,111 +2251,6 @@
       "summary": "একজন মানুষ সাধারণত প্রতি মিনিটে ১৫ থেকে ২০ বার চোখের পলক ফেলে। সেই হিসাবে আমাদের জেগে থাকার সময়ের প্রায় ১০ শতাংশই কাটে চোখ বন্ধ অবস্থায়",
       "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> একজন মানুষ সাধারণত প্রতি মিনিটে ১৫ থেকে ২০ বার চোখের পলক ফেলে। সেই হিসাবে আমাদের জেগে থাকার সময়ের প্রায় ১০ শতাংশই কাটে চোখ বন্ধ অবস্থায়</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
       "image": "https://media.prothomalo.com/prothomalo-bangla/2022-11/45ca2cfe-88fb-4de4-92c3-283ead44efbd/eye.jpg",
-      "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
-    },
-    {
-      "id": 1798819935072,
-      "title": "চীনা গাড়ি আমদানি নিষিদ্ধ করলেন ট্রাম্প",
-      "category": "economy",
-      "categoryBn": "অর্থনীতি ও ব্যবসা",
-      "subCategory": "অর্থনীতি ও ব্যবসা",
-      "status": "UPDATE",
-      "author": "বাংলাদেশ নিউজ হাব ডেস্ক",
-      "pubDate": "2027-01-01T12:58:51.000Z",
-      "readTime": "৩ মিনিট",
-      "summary": "চীনা গাড়ি আমদানি নিষিদ্ধ করলেন ট্রাম্প",
-      "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> চীনা গাড়ি আমদানি নিষিদ্ধ করলেন ট্রাম্প</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2027-01-01/mjjpvieg/china-car.jpg",
-      "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
-    },
-    {
-      "id": 1798820046957,
-      "title": "বাংলাদেশের যুদ্ধবিমান ও অ্যাটাক হেলিকপ্টার কেনার বিষয়ে যা জানালো ভারত",
-      "category": "national",
-      "categoryBn": "জাতীয়",
-      "subCategory": "জাতীয়",
-      "status": "UPDATE",
-      "author": "বাংলাদেশ নিউজ হাব ডেস্ক",
-      "pubDate": "2027-01-01T12:57:19.000Z",
-      "readTime": "৩ মিনিট",
-      "summary": "বাংলাদেশের যুদ্ধবিমান ও অ্যাটাক হেলিকপ্টার কেনার বিষয়ে যা জানালো ভারত",
-      "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> বাংলাদেশের যুদ্ধবিমান ও অ্যাটাক হেলিকপ্টার কেনার বিষয়ে যা জানালো ভারত</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
-      "image": "https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=1200&q=80",
-      "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
-    },
-    {
-      "id": 1798820767558,
-      "title": "পিটুনির পর সড়কের পাশে ফেলে দেওয়া হয়, বাড়িতে ফিরতেই তরুণের মৃত্যু",
-      "category": "national",
-      "categoryBn": "জাতীয়",
-      "subCategory": "জাতীয়",
-      "status": "UPDATE",
-      "author": "বাংলাদেশ নিউজ হাব ডেস্ক",
-      "pubDate": "2027-01-01T12:57:08.000Z",
-      "readTime": "৩ মিনিট",
-      "summary": "আজ শুক্রবার সকাল আটটার দিকে যশোরের অভয়নগরে নিজ বাড়িতে মারা যান ডালিম শেখ নামের ওই তরুণ।",
-      "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> আজ শুক্রবার সকাল আটটার দিকে যশোরের অভয়নগরে নিজ বাড়িতে মারা যান ডালিম শেখ নামের ওই তরুণ।</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2022-06/9042c812-0014-4bfc-9604-fc964e860e33/death.png",
-      "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
-    },
-    {
-      "id": 1798820336715,
-      "title": "‘ডিয়ার পিএম আঙ্কেল’ লেখা শিশুর চিরকুট পেলেন প্রধানমন্ত্রী",
-      "category": "politics",
-      "categoryBn": "রাজনীতি",
-      "subCategory": "রাজনীতি",
-      "status": "UPDATE",
-      "author": "বাংলাদেশ নিউজ হাব ডেস্ক",
-      "pubDate": "2027-01-01T12:55:00.000Z",
-      "readTime": "৩ মিনিট",
-      "summary": "‘ডিয়ার পিএম আঙ্কেল’ লেখা শিশুর চিরকুট পেলেন প্রধানমন্ত্রী",
-      "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> ‘ডিয়ার পিএম আঙ্কেল’ লেখা শিশুর চিরকুট পেলেন প্রধানমন্ত্রী</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
-      "image": "https://media.prothomalo.com/prothomalo-bangla/2027-01-01/6k8x0hhn/WEB.jpg",
-      "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
-    },
-    {
-      "id": 1798820621879,
-      "title": "‘ডিয়ার পিএম আঙ্কেল’ লেখা শিশুর চিরকুট পেলেন প্রধানমন্ত্রী",
-      "category": "politics",
-      "categoryBn": "রাজনীতি",
-      "subCategory": "রাজনীতি",
-      "status": "UPDATE",
-      "author": "বাংলাদেশ নিউজ হাব ডেস্ক",
-      "pubDate": "2027-01-01T12:55:00.000Z",
-      "readTime": "৩ মিনিট",
-      "summary": "‘ডিয়ার পিএম আঙ্কেল’ লেখা শিশুর চিরকুট পেলেন প্রধানমন্ত্রী",
-      "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> ‘ডিয়ার পিএম আঙ্কেল’ লেখা শিশুর চিরকুট পেলেন প্রধানমন্ত্রী</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
-      "image": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?auto=format&fit=crop&w=1200&q=80",
-      "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
-    },
-    {
-      "id": 1798820468448,
-      "title": "শনিবার পটুয়াখালী যাচ্ছেন প্রধানমন্ত্রী, কর্মসূচিতে যা থাকছে",
-      "category": "politics",
-      "categoryBn": "রাজনীতি",
-      "subCategory": "রাজনীতি",
-      "status": "UPDATE",
-      "author": "বাংলাদেশ নিউজ হাব ডেস্ক",
-      "pubDate": "2027-01-01T12:53:54.000Z",
-      "readTime": "৩ মিনিট",
-      "summary": "শনিবার পটুয়াখাল��� যাচ্ছেন প্রধানমন্ত্রী, কর্মসূচিতে যা থাকছে",
-      "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> শনিবার পটুয়াখাল��� যাচ্ছেন প্রধানমন্ত্রী, কর্মসূচিতে যা থাকছে</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
-      "image": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?auto=format&fit=crop&w=1200&q=80",
-      "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
-    },
-    {
-      "id": 1798820311405,
-      "title": "আওয়ামী লীগ দেশকে নয়, ভারতকে বিশ্বাস করে",
-      "category": "politics",
-      "categoryBn": "রাজনীতি",
-      "subCategory": "রাজনীতি",
-      "status": "UPDATE",
-      "author": "বাংলাদেশ নিউজ হাব ডেস্ক",
-      "pubDate": "2027-01-01T12:52:02.000Z",
-      "readTime": "৩ মিনিট",
-      "summary": "আওয়ামী লীগ দেশকে নয়, ভারতকে বিশ্বাস করে",
-      "content": "<div class=\"space-y-4 text-slate-800 dark:text-slate-200 text-base leading-relaxed font-normal\"><p class=\"font-bold text-slate-900 dark:text-white pb-2 border-b border-slate-200 dark:border-slate-800\"><strong>বিশেষ প্রতিবেদন:</strong> আওয়ামী লীগ দেশকে নয়, ভারতকে বিশ্বাস করে</p><p>এই সংবাদটি আমাদের রিয়েল-টাইম নিউজ সার্ভারের মাধ্যমে স্বয়ংক্রিয়ভাবে সংগৃহীত এবং প্রক্রিয়াজাত করা হয়েছে। দেশের সর্বশেষ ও গুরুত্বপূর্ণ আপডেট পেতে আমাদের সাথেই থাকুন।</p></div>",
-      "image": "https://images.unsplash.com/photo-1540910419892-4a36d2c3266c?auto=format&fit=crop&w=1200&q=80",
       "source": "বাংলাদেশ নিউজ হাব (এক্সক্লুসিভ)"
     }
   ]
